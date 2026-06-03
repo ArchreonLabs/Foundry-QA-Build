@@ -1,6 +1,3 @@
-# Foundry QA Build
+# Foundry Builds
 
-Closed beta distribution repository for Foundry by DeepAnvil.
-
-This repository is used to distribute QA builds to invited testers only.
-Do not share download links publicly.
+Distribution repository for Foundry by Archreon Labs.
